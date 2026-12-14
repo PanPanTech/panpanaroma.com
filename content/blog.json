@@ -32,6 +32,313 @@
   },
   "posts": [
     {
+      "slug": "wholesale-private-label-essential-oils-guide",
+      "title": "Wholesale Private Label Essential Oils: Sourcing & OEM Guide",
+      "category": "private-label",
+      "excerpt": "Compare bulk wholesale, white label and custom private label essential oil models, and prepare a clear RFQ covering SKUs, packaging, samples and documents.",
+      "answer": "Wholesale private label essential oils let brands sell bottled single oils or curated sets under their own brand name and artwork, while bulk wholesale supplies unbranded liquid for in-house filling. Start by choosing between white label stock formats and custom private label packaging, then confirm your SKU list, bottle assembly, sampling plan and destination documents in one RFQ.",
+      "status": "published",
+      "reviewStatus": "approved",
+      "publishedAt": "2026-12-14T15:30:00Z",
+      "updatedAt": "2026-12-14T15:30:00Z",
+      "author": {
+        "name": "PanPan Aroma Editorial Team",
+        "type": "Organization",
+        "path": "/about/"
+      },
+      "image": "/illustrations/packaging-study.svg",
+      "imageAlt": "Illustration of a neutral amber bottle and carton packaging",
+      "seo": {
+        "title": "Wholesale Private Label Essential Oils: Buyer’s Guide",
+        "description": "Compare white label, private label and bulk wholesale essential oils. Learn how to scope SKUs, packaging, sampling, documents and RFQs for your brand.",
+        "keywords": [
+          "essential oils wholesale private label",
+          "private label essential oils",
+          "essential oils private labeling",
+          "white label vs private label essential oils"
+        ]
+      },
+      "sections": [
+        {
+          "id": "models-compared",
+          "heading": "Bulk wholesale, white label and private label compared",
+          "paragraphs": [
+            "Buyers searching for wholesale private label essential oils often evaluate three distinct supply routes. Separating these routes at the start prevents mismatched quotations and unrealistic timeline expectations.",
+            "Each route shifts where filling, packaging procurement, artwork control and compliance labelling sit between your team and your supply partner."
+          ],
+          "bullets": [
+            "Bulk wholesale: unbranded oil supplied by weight or drum/container volume for brands that fill, blend and label in-house or through a local co-packer.",
+            "White label (stock bottled format): ready-to-fill standard bottle assemblies and standard oil selections paired with your custom brand label, offering faster onboarding and simpler packaging management.",
+            "Custom private label / OEM: tailored assortment, custom bottle or cap selection, custom printed labels, inner trays, gift boxes or curated multi-bottle sets built to your brand brief."
+          ]
+        },
+        {
+          "id": "scope-opening-line",
+          "heading": "Scope your opening SKU list before requesting quotes",
+          "paragraphs": [
+            "One of the most common delays in private label essential oil projects comes from quoting too many unverified SKUs at once. Every additional oil, bottle volume or gift-box configuration adds separate sampling, artwork dielines, label print runs and packing checks.",
+            "Begin with a focused core assortment—such as your primary single essential oils, key carrier oils or one flagship gift set—and group optional expansion scents separately. Keep your SKU sheet structured so each oil, fill size and label version has one clear line item."
+          ],
+          "bullets": [
+            "Separate core launch SKUs from phase-two additions so quotations remain clear.",
+            "Confirm bottle fill sizes (for example 10 ml, 15 ml, 30 ml or 100 ml) and whether you need single retail boxes or multi-bottle sets.",
+            "Verify whether each SKU is a single botanical essential oil, a carrier oil, a fragrance oil or a formulated blend."
+          ]
+        },
+        {
+          "id": "packaging-and-artwork",
+          "heading": "Align bottle assemblies, labels and cartons early",
+          "paragraphs": [
+            "In private label essential oil projects, packaging decisions directly affect unit cost, minimum order quantities and production timing. A bottle is not a standalone component—it must be verified as a complete assembly with its neck finish, orifice reducer or glass dropper, liner and cap.",
+            "Lock the physical bottle specification before finalizing label artwork. Measure the usable straight panel, verify the printer’s dieline and confirm outer-carton packing counts so label printing and shipping calculations stay synchronized."
+          ],
+          "bullets": [
+            "Confirm bottle glass colour, neck size, dropper or reducer insert and tamper-evident cap as one matched set.",
+            "Keep digital proofs, printed proofs and applied bottle samples as separate sign-off milestones.",
+            "Confirm required retail labelling elements for your destination market with your compliance advisor before releasing print files."
+          ]
+        },
+        {
+          "id": "sampling-and-documents",
+          "heading": "Sequence sampling, specifications and document checks",
+          "paragraphs": [
+            "Approve oil aroma and packaging fit through physical samples before locking commercial quantities. Keep sample codes tied to written specifications so production matches what your team evaluated.",
+            "Document requests should also be scoped per SKU and destination market. Ask which technical files—such as Specification Sheets, COAs or SDS documents—are available for the exact quoted materials, and confirm any market-specific import or cosmetic registration responsibilities early in the project."
+          ]
+        },
+        {
+          "id": "private-label-rfq",
+          "heading": "Private label essential oil RFQ checklist",
+          "paragraphs": [
+            "Sending a complete brief allows a supply partner to clarify feasibility, MOQ structure, sample options and realistic lead times in one structured response rather than generic estimates."
+          ],
+          "bullets": [
+            "Supply route: white label stock packaging, custom private label single bottles, multi-bottle gift sets or bulk oil.",
+            "SKU list: oil names, intended application categories (diffuser, home fragrance, massage or personal-care formulation) and fill volumes.",
+            "Packaging brief: target bottle style, closure type, label finish and gift-box or unit-carton needs.",
+            "Quantity target: estimated units per SKU or total set count for the opening order.",
+            "Destination and documents: shipping country/region, target launch window and required COA/SDS or specification questions."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "What is the difference between white label and private label essential oils?",
+          "answer": "White label typically uses standard stock bottle assemblies and established oil options finished with your brand label, while private label (OEM) can include customized bottle and cap combinations, tailored multi-bottle sets, custom gift boxes and dedicated packaging specifications."
+        },
+        {
+          "question": "How do I decide between bulk wholesale and private label bottled oils?",
+          "answer": "Choose bulk wholesale if you already have filling equipment, packaging inventory or a local co-packer. Choose private label bottled oils if you want filled, labelled and boxed units prepared to your packaging brief without managing filling operations yourself."
+        },
+        {
+          "question": "What affects MOQs and lead times in private label essential oil orders?",
+          "answer": "Minimum order quantities and lead times depend on whether bottles and caps are stock components or custom-sourced, label and box printing methods, the number of SKUs in the order, and artwork approval timing. Commercial terms are confirmed against your specific project brief."
+        },
+        {
+          "question": "What should I prepare before contacting a private label essential oil supplier?",
+          "answer": "Prepare your target SKU list, bottle sizes, preferred packaging style, estimated quantity per SKU, destination market and a list of documentation questions. Even an early draft brief helps clarify sampling steps and realistic commercial options."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PanPan Aroma private label essential oil services",
+          "href": "/private-label-essential-oils/",
+          "note": "Overview of private label single oils, packaging options and brand project support."
+        },
+        {
+          "title": "How to start a private label essential oil brand",
+          "href": "/resources/start-private-label-essential-oil-brand/",
+          "note": "Step-by-step brand planning framework from assortment to launch."
+        },
+        {
+          "title": "Private label MOQ, sampling and lead-time guide",
+          "href": "/resources/private-label-moq-sampling-lead-time/",
+          "note": "Understand how packaging and SKU scope shape commercial terms."
+        },
+        {
+          "title": "Private label packaging and label options",
+          "href": "/private-label-essential-oils/packaging/",
+          "note": "Explore amber bottle, closure, label and carton coordination."
+        }
+      ],
+      "related": [
+        {
+          "label": "Explore private label essential oils",
+          "href": "/private-label-essential-oils/"
+        },
+        {
+          "label": "Private label gift sets & assortments",
+          "href": "/private-label-essential-oils/sets/"
+        },
+        {
+          "label": "Request a private label quote",
+          "href": "/request-quote/"
+        },
+        {
+          "label": "Existing Brand vs Generic Label vs Private Label Oils",
+          "href": "/blog/existing-brand-generic-private-label-oils/"
+        },
+        {
+          "label": "Essential Oils Order Form & Multi-SKU Sheet Template",
+          "href": "/blog/essential-oil-multi-sku-order-sheet/"
+        }
+      ]
+    },
+    {
+      "slug": "wholesale-citrus-essential-oils-sourcing-guide",
+      "title": "Wholesale Citrus Essential Oils: A Buyer’s Sourcing Guide",
+      "category": "selection",
+      "excerpt": "Compare cold-pressed and steam-distilled citrus essential oils, define storage and packaging requirements, and structure a clear bulk or bottled RFQ.",
+      "answer": "When sourcing wholesale citrus essential oils—such as sweet orange, lemon, bergamot, lime or grapefruit—specify the botanical species, peel extraction method (cold-pressed versus steam-distilled), intended product category, packaging format and storage handling in your initial brief. Request product-specific COA and SDS documents before approving samples or comparing supplier quotes.",
+      "status": "published",
+      "reviewStatus": "approved",
+      "publishedAt": "2026-12-14T15:30:00Z",
+      "updatedAt": "2026-12-14T15:30:00Z",
+      "author": {
+        "name": "PanPan Aroma Editorial Team",
+        "type": "Organization",
+        "path": "/about/"
+      },
+      "image": "/illustrations/aroma-study.svg",
+      "imageAlt": "Illustration of botanical aroma directions and an unlabelled amber bottle",
+      "seo": {
+        "title": "Wholesale & Bulk Citrus Essential Oils Sourcing Guide",
+        "description": "Sourcing bulk or wholesale citrus essential oils? Compare cold-pressed vs steam-distilled options, storage, packaging and RFQ specs for brand buyers.",
+        "keywords": [
+          "wholesale citrus essential oils",
+          "bulk citrus oils supplier",
+          "citrus oil distributor",
+          "wholesale sweet orange lemon bergamot oil"
+        ]
+      },
+      "sections": [
+        {
+          "id": "citrus-varieties",
+          "heading": "Define the citrus variety and botanical identity early",
+          "paragraphs": [
+            "Commercial buyers often start with broad aroma terms like orange, lemon or bergamot, but citrus portfolios cover distinct botanical species, peel variants and processing profiles. Sweet orange, bitter orange, lemon, lime, grapefruit, mandarin and bergamot behave differently in diffuser blends, home fragrance, candle applications and personal-care formulations.",
+            "Before requesting quotations, list the exact common name alongside any required botanical species, plant part and processing notes. If your project requires a particular citrus variant—such as bergapten-free bergamot for specific leave-on cosmetic categories—state that requirement explicitly so suppliers quote the right material rather than a standard grade."
+          ],
+          "bullets": [
+            "Core wholesale citrus candidates: sweet orange, lemon, bergamot, lime, grapefruit and mandarin.",
+            "Record botanical name, plant part (typically peel) and any specialized processing notes on every RFQ line.",
+            "Keep single botanical essential oils distinct from citrus fragrance oils or aroma blends in your purchasing sheet."
+          ]
+        },
+        {
+          "id": "extraction-methods",
+          "heading": "Compare cold-pressed and steam-distilled citrus oils",
+          "paragraphs": [
+            "Most citrus peel oils are available in cold-pressed (expressed) or steam-distilled formats, and the two options differ in aroma profile, colour, clarity and formulation handling. Cold-pressed oils typically retain a bright, fresh peel character and natural pigment, while steam-distilled oils are often clearer with a lighter, drier top note.",
+            "Your choice should follow the finished product category rather than price alone. Home-fragrance diffusers, room sprays, candle blends, soaps and personal-care formulations each have distinct solubility, colour and regulatory review considerations. Confirm applicable IFRA category guidance and formulation limits with your technical reviewer using the exact batch documentation for the proposed oil."
+          ],
+          "bullets": [
+            "Cold-pressed (expressed): vibrant peel character and natural colour; confirm handling and destination category requirements for leave-on formulas.",
+            "Steam-distilled: lighter colour and crisp profile; frequently evaluated when clarity or specific formulation tolerances are prioritized.",
+            "Never compare a cold-pressed quote directly against a steam-distilled quote without separating the specification."
+          ]
+        },
+        {
+          "id": "storage-packaging",
+          "heading": "Specify packaging, headspace and storage protection",
+          "paragraphs": [
+            "Citrus essential oils are generally more sensitive to light, heat and oxygen exposure than heavier woody or resinous oils. Over time, improper storage or excessive container headspace can shift the top-note profile from bright peel toward flat or sharp notes.",
+            "Match the container format to your filling schedule and turnover rate. Bulk buyers filling in-house typically evaluate light-blocking drums, aluminium containers or amber glass formats, while private label brands ordering filled retail bottles should confirm amber or UV-protective glass, compatible dropper inserts, tamper-evident closures and outer-carton protection."
+          ],
+          "bullets": [
+            "Specify bulk liquid containers or filled retail bottle sizes (such as 10 ml, 30 ml or 100 ml) upfront.",
+            "Ask how containers are sealed and protected against light and air during transit.",
+            "Align order quantities with realistic shelf-turnover planning rather than overbuying a single citrus lot."
+          ]
+        },
+        {
+          "id": "citrus-rfq-checklist",
+          "heading": "What to include in a wholesale citrus oil RFQ",
+          "paragraphs": [
+            "A structured citrus enquiry saves rounds of clarification and makes supplier quotations directly comparable. Put every SKU, format and documentation question in one table before sending your request.",
+            "Handle certification or testing questions as product-specific checks: request what is available for the exact quoted SKU and batch rather than assuming one certificate covers an entire citrus range."
+          ],
+          "bullets": [
+            "Product list: citrus variety, required botanical identity and whether you want cold-pressed or steam-distilled supply.",
+            "Intended use category: diffuser oil, candle fragrance, personal-care ingredient, massage oil blend or retail single oil.",
+            "Supply format and volume: bulk weight/volume or filled bottle size, packaging components and estimated order quantity.",
+            "Sample brief: sample bottle size, evaluation criteria and shipping destination.",
+            "Documentation questions: product-specific COA, SDS, allergen or IFRA statements available for the proposed batch."
+          ]
+        },
+        {
+          "id": "sample-review",
+          "heading": "Run a disciplined citrus sample review",
+          "paragraphs": [
+            "Evaluate citrus samples under consistent room conditions and log the exact supplier code, sample date and processing method next to your aroma notes. Test each candidate in your intended base—such as a diffuser carrier, wax test or carrier-oil dilution—before committing to commercial volume.",
+            "Keep a retained reference sample sealed in cool, dark storage so incoming production lots can be checked against the original approved material and its corresponding documentation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "What is the difference between cold-pressed and steam-distilled citrus essential oils for wholesale buyers?",
+          "answer": "Cold-pressed citrus oils are mechanically expressed from the peel and generally offer a brighter, fuller peel aroma with natural colour. Steam-distilled citrus oils are typically clearer with a crisper top note. Buyers should choose based on their target product category, clarity needs and technical review of the product-specific specification."
+        },
+        {
+          "question": "Should I source citrus essential oils in bulk or pre-filled bottles?",
+          "answer": "Choose bulk supply if you fill in-house, blend custom formulas or manage your own bottling line. Choose pre-filled or private label bottles if you want finished retail units with matched amber glass, inserts, caps and applied labels ready for distribution."
+        },
+        {
+          "question": "Which documents should I request from a wholesale citrus oil supplier?",
+          "answer": "Ask for product-specific documentation tied to the quoted SKU or lot, typically a Specification Sheet, Certificate of Analysis (COA), Safety Data Sheet (SDS) and, where needed for your destination market and product category, IFRA conformity information."
+        },
+        {
+          "question": "How should wholesale citrus essential oils be stored after delivery?",
+          "answer": "Store citrus oils tightly sealed in cool, dark conditions away from direct sunlight and heat sources, and minimize air headspace after opening to preserve aroma consistency across the batch."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PanPan Aroma wholesale essential oils",
+          "href": "/essential-oils/",
+          "note": "Explore wholesale single essential oil candidates, including citrus aroma directions."
+        },
+        {
+          "title": "Essential oil aroma families buyer guide",
+          "href": "/resources/essential-oil-aroma-families/",
+          "note": "Compare citrus, floral, herbal, woody and spicy directions when building an assortment."
+        },
+        {
+          "title": "Bulk versus bottled essential oils",
+          "href": "/resources/bulk-vs-bottled-essential-oils/",
+          "note": "Decide between bulk liquid supply and pre-filled bottled formats."
+        },
+        {
+          "title": "COA, SDS and GC/MS guide for buyers",
+          "href": "/resources/coa-sds-gc-ms-guide/",
+          "note": "Understand what each technical document covers and how to request it per SKU."
+        }
+      ],
+      "related": [
+        {
+          "label": "Browse wholesale essential oils",
+          "href": "/essential-oils/"
+        },
+        {
+          "label": "Request a wholesale citrus oil quote",
+          "href": "/request-quote/"
+        },
+        {
+          "label": "Request citrus oil samples",
+          "href": "/request-samples/"
+        },
+        {
+          "label": "How to Shortlist Essential Oil Samples by Aroma",
+          "href": "/blog/aroma-shortlist-for-wholesale-buyers/"
+        },
+        {
+          "label": "Essential Oil RFQ Checklist: 7 Things to Include",
+          "href": "/blog/essential-oil-rfq-checklist/"
+        }
+      ]
+    },
+    {
       "slug": "supplier-comparison-matrix-essential-oils",
       "title": "Build an Essential Oil Supplier Comparison Matrix",
       "category": "sourcing",
@@ -290,7 +597,7 @@
       "status": "published",
       "reviewStatus": "approved",
       "publishedAt": "2026-10-27T15:03:44Z",
-      "updatedAt": "2026-10-27T15:03:44Z",
+      "updatedAt": "2026-12-14T15:30:00Z",
       "author": {
         "name": "PanPan Aroma Editorial Team",
         "type": "Organization",
@@ -406,6 +713,10 @@
         {
           "label": "Keep Essential Oils, Fragrances and Blends Separate in Your Product Data",
           "href": "/blog/essential-oil-fragrance-oil-catalog-separation/"
+        },
+        {
+          "label": "Essential Oils Order Form & Multi-SKU Sheet Template",
+          "href": "/blog/essential-oil-multi-sku-order-sheet/"
         }
       ]
     },
@@ -663,11 +974,11 @@
       "title": "A Carrier Oil Specification Checklist for Brand Buyers",
       "category": "selection",
       "excerpt": "Turn a carrier oil name into a clear selection brief covering material identity, processing, application, packaging and sample questions.",
-      "answer": "Start a carrier oil brief with the exact material identity, intended application and required processing state. Add the supply format, packaging conditions and sample questions your team needs to resolve. Separate confirmed requirements from preferences, and ask for a specification that describes the actual proposed supply.",
+      "answer": "A wholesale carrier oil specification checklist should define the exact botanical identity, processing method (such as cold-pressed or refined), intended application, bulk or bottled packaging and sample approval criteria. Separate mandatory specifications from preferences so every supplier quotes on the same material and provides product-specific documentation.",
       "status": "published",
       "reviewStatus": "approved",
       "publishedAt": "2026-10-27T15:03:44Z",
-      "updatedAt": "2026-10-27T15:03:44Z",
+      "updatedAt": "2026-12-14T15:30:00Z",
       "author": {
         "name": "PanPan Aroma Editorial Team",
         "type": "Organization",
@@ -676,11 +987,12 @@
       "image": "/illustrations/aroma-study.svg",
       "imageAlt": "Illustration of botanical aroma directions and an unlabelled amber bottle",
       "seo": {
-        "title": "Carrier Oil Buying Specification Checklist",
-        "description": "Prepare a wholesale carrier oil brief with identity, processing, application, packaging, sample requirements and clear supplier questions.",
+        "title": "Wholesale Carrier Oil Specification Checklist",
+        "description": "Sourcing bulk or wholesale carrier oils? Use this specification checklist to confirm botanical identity, processing, packaging and samples before quoting.",
         "keywords": [
-          "carrier oil specification checklist",
-          "wholesale carrier oil buying brief",
+          "wholesale carrier oil specification checklist",
+          "bulk carrier oil supplier brief",
+          "wholesale carrier oils buying guide",
           "carrier oil sample requirements"
         ]
       },
@@ -920,11 +1232,11 @@
       "title": "How to Confirm Essential Oil Label Size and Print Proofs",
       "category": "private-label",
       "excerpt": "Measure the actual labeling area, confirm the printer's dieline and compare digital, printed and applied samples before releasing artwork.",
-      "answer": "Confirm label size on the selected physical bottle and the printer's approved dieline. Record the usable labeling area, label orientation, seam or gap and application method. Treat digital proofs, printed proofs and applied samples as separate review stages: each answers different questions, and none should silently approve the others.",
+      "answer": "To confirm essential oil bottle label sizes, measure the usable straight panel on the actual physical bottle and match it to your printer’s approved dieline. Record label orientation, seam gap and application method, then approve digital proofs, printed proofs and applied bottle samples as three separate stages.",
       "status": "published",
       "reviewStatus": "approved",
       "publishedAt": "2026-10-27T15:03:44Z",
-      "updatedAt": "2026-10-27T15:03:44Z",
+      "updatedAt": "2026-12-14T15:30:00Z",
       "author": {
         "name": "PanPan Aroma Editorial Team",
         "type": "Organization",
@@ -933,12 +1245,13 @@
       "image": "/illustrations/packaging-study.svg",
       "imageAlt": "Illustration of a neutral amber bottle, blank label and carton packaging",
       "seo": {
-        "title": "Essential Oil Label Size and Print Proof Checklist",
-        "description": "Confirm usable bottle label area, dielines, print instructions and applied samples without assuming one label size fits every essential oil bottle.",
+        "title": "Essential Oil Bottle Label Sizes & Print Proof Guide",
+        "description": "How to measure essential oil bottle label sizes, verify printer dielines and review digital, printed and applied proofs before private label production.",
         "keywords": [
-          "essential oil label size",
+          "essential oil bottle label sizes",
+          "essential oil label size checklist",
           "essential oil label print proof",
-          "bottle label measurement checklist"
+          "private label bottle label measurement"
         ]
       },
       "sections": [
@@ -1792,7 +2105,7 @@
       "status": "published",
       "reviewStatus": "approved",
       "publishedAt": "2026-10-27T15:03:44Z",
-      "updatedAt": "2026-10-27T15:03:44Z",
+      "updatedAt": "2026-12-14T15:30:00Z",
       "author": {
         "name": "PanPan Aroma Editorial Team",
         "type": "Organization",
@@ -1909,6 +2222,10 @@
         {
           "label": "Link Material Batches, Filling Records and Labels in One Project File",
           "href": "/blog/essential-oil-batch-traceability-record/"
+        },
+        {
+          "label": "Essential Oils Order Form & Multi-SKU Sheet Template",
+          "href": "/blog/essential-oil-multi-sku-order-sheet/"
         }
       ]
     },
@@ -2295,11 +2612,11 @@
       "title": "Build a Multi-SKU Essential Oil Order Sheet That Stays Clear",
       "category": "sourcing",
       "excerpt": "Use one unique line for every oil, fill, label and case configuration, with quantity units that remain clear from quotation through receiving.",
-      "answer": "Give each unique combination of material, fill size, bottle, label and packing configuration its own order line and reference. State whether the quantity means bottles, sets, cartons or liquid weight. Keep totals as calculated summaries, not substitutes for line-level detail, and connect each row to the specification and artwork versions it requires.",
+      "answer": "A wholesale essential oils order form should give every unique combination of oil, fill size, bottle, label version and carton packing its own SKU line. State clearly whether quantities mean bottles, sets, cartons or bulk weight, and link each row to its approved specification and artwork version.",
       "status": "published",
       "reviewStatus": "approved",
       "publishedAt": "2026-10-27T15:03:44Z",
-      "updatedAt": "2026-10-27T15:03:44Z",
+      "updatedAt": "2026-12-14T15:30:00Z",
       "author": {
         "name": "PanPan Aroma Editorial Team",
         "type": "Organization",
@@ -2308,11 +2625,12 @@
       "image": "/illustrations/sourcing-workbench.svg",
       "imageAlt": "Illustration of amber bottles, botanical branches and a purchasing brief",
       "seo": {
-        "title": "Multi-SKU Essential Oil Order Sheet Template",
-        "description": "Organize oil identity, fill size, label versions, case packing and quantity units in a clear multi-SKU wholesale order worksheet.",
+        "title": "Essential Oils Order Form & Multi-SKU Sheet Template",
+        "description": "Use a clear wholesale essential oils order form to list each oil, fill size, bottle, label version and carton unit—preventing multi-SKU quoting errors.",
         "keywords": [
+          "essential oils order form",
           "essential oil multi SKU order sheet",
-          "essential oil wholesale order template",
+          "wholesale essential oil order template",
           "private label oil SKU configuration"
         ]
       },
